@@ -32,4 +32,4 @@ Yani model "Kütüphane" dediğinde bu örneklerde üç seferden yalnızca birin
 ## 6. Yüksek güven neden doğruluk garantisi değildir?
 Güven skoru, modelin kendi tahminine verdiği puandır; tahminin gerçekle karşılaştırılmış hali değildir. Model benzer görünen tabelaları karıştırabilir, az ya da tek tip veriyle eğitilmiş olabilir, kötü ışık, açı veya bulanıklık yüzünden yanılabilir. Bu durumlarda yanlış cevaba da yüksek puan verebilir.
 
-Bu örnekte otomatik kabul edilen 4 tahminin 1'i yanlıştır. Eşik tek başına yeterli değildir; otomatik kabul edilenlerden de ara ara örnek kontrol edilmelidir. Ayrıca 6 örnek, modelin genel başarısı hakkında kesin yargı için çok azdır.
+Bu test setinde otomatik kabul edilen 4 tahminin 1'i yanlıştır. Eşik tek başına yeterli değildir; otomatik kabul edilenlerden de ara ara örnek kontrol edilmelidir. Ayrıca 6 örnek, modelin genel başarısı hakkında kesin yargı için çok azdır.
