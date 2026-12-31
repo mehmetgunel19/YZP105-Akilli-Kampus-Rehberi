@@ -40,7 +40,7 @@ Tüm bağlantılar açıkken önce A denenirse DFS, G → A → L → K (3 adım
 ## 4. IF–THEN karar kuralları
 **Kural 1 – Kapalı bağlantı**
 
-    EĞER rotada kullanılabilecek bir bağlantı kapalıysa
+    EĞER rotadaki bir bağlantı kapalıysa
     O HALDE o bağlantıyı haritadan çıkar, BFS ile rotayı yeniden hesapla ve kullanıcıya kapanmayı bildir.
     Hiç rota kalmıyorsa kullanıcıyı görevliye yönlendir.
 
