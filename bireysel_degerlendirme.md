@@ -19,7 +19,7 @@ Rota dil modeline bırakılmadan harita üzerinde BFS ile hesaplanmalı, kapanma
 Yalnızca gerekli veri toplanmalı; konum ve görüntüler mümkünse saklanmamalı; fotoğraflardaki yüzler bulanıklaştırılmalı; kullanıcı bilgilendirilip onayı alınmalı; veriler şifrelenmeli, erişim sınırlanmalı, süresi dolunca silinmeli ve KVKK'ya uyulmalıdır.
 
 **7. Deneylerde karşılaşılan en önemli hata nedir?**
-[Görev 3 sonuçlarına göre doldurulacak]
+Prompt 1 ile yapılan Test 2'de Gemini, hedefimi bilmeden Danışma'yı seçip rota verdi ve Kütüphane'ye geçmiş olabileceğimi varsaydı. Gerçek bir kampüste bu, ziyaretçiyi yanlış yere yönlendirebilir. Prompt 2 ve 3'te "hedef belli değilse önce sor" kuralı eklenince bu davranış görülmedi.
 
 **8. Sistem hangi durumlarda insan kontrolüne ihtiyaç duyar?**
 Tabela tanıma güveni %80'in altındaysa, hiçbir açık rota yoksa, kapanma bilgisi çelişkiliyse, kullanıcı yanlış yönlendirildiğini bildirirse veya acil durum ve erişilebilirlik ihtiyacı varsa. Yüksek güvenli tahminler de (Örnek 2'deki gibi) yanlış olabileceği için ara ara denetlenmelidir.
