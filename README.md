@@ -1,5 +1,3 @@
-# Akilli-Kampus-Rehberi-Quiz
-
 # YZP105 – Akıllı Kampüs Rehberi
 
 ## Çalışmanın amacı
@@ -11,7 +9,7 @@ Kampüste ziyaretçilere yol gösteren, yön tabelalarını tanıyan ve sorular�
 - Kapalı bağlantı: D – K
 
 ## Kullanılan yapay zekâ aracı
-Prompt deneylerinde kullanılan araç: [Gemini]
+Prompt deneylerinde Gemini, ödevin hazırlanmasında Claude kullanılmıştır.
 
 ## Dosyalar
 | Dosya | İçerik |
