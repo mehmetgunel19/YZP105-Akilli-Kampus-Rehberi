@@ -18,4 +18,3 @@ Prompt deneylerinde Gemini, ödevin hazırlanmasında Claude kullanılmıştır.
 | model_analizi.md | Görev 2: model sonuçlarının değerlendirilmesi |
 | prompt_deneyleri.md | Görev 3: promptlar, gerçek çıktılar, karşılaştırma |
 | bireysel_degerlendirme.md | Görev 4: soru cevapları |
-| kanitlar/ | Ekran görüntüleri (isteğe bağlı) |
