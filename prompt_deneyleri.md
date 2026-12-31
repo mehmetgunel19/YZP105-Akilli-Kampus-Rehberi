@@ -17,13 +17,36 @@ Sorularıma cevap ver.
 
 ### Gerçek çıktılar
 **Test 1:**
-> [CEVABI OLDUĞU GİBİ YAPIŞTIR]
+>D–K bağlantısı kapalı olduğu için Giriş'ten (G) Kütüphane'ye (K) gidebileceğin en kısa rota:
+
+G → A → L → K (3 adım)
+- Giriş → Asansör → Laboratuvar → Kütüphane
+
+Alternatif olarak daha uzun bir yol izlemek istersen şu rotayı da kullanabilirsin:
+- G → D → O → A → L → K (5 adım)
 
 **Test 2:**
-> [CEVABI OLDUĞU GİBİ YAPIŞTIR]
+> ```
+Nereye gideceğini tam bilmiyorsan en mantıklı ilk durak bilgi alabileceğin Danışma (D) olur. (Eğer okul veya kayıtla ilgili resmi bir işlemin varsa Öğrenci İşleri (O) de doğru adres olabilir.)
+
+Şu an bulunduğun noktaya göre Danışma'ya (D) şu rotalarla ulaşabilirsin:
+- Giriş'teysen (G):
+  - G → D (1 adım)
+- Bir önceki rotayla Kütüphane'ye (K) geçtiysen (D–K bağlantısı kapalı olduğu için):
+  - K → L → A → G → D (4 adım)
+  - Alternatif: K → L → A → O → D (4 adım)
+
+Şu an hangi noktada olduğunu ve nasıl bir işin olduğunu söylersen seni doğrudan doğru birime yönlendirebilirim.
+```
 
 **Test 3:**
-> [CEVABI OLDUĞU GİBİ YAPIŞTIR]
+> ```
+Verdiğin haritada Kantin noktası ve bağlantıları yer almadığı için girişten oraya bir rota veya kestirme yol tarif edemiyorum.
+
+İki seçeneğin var:
+- Kantinin haritadaki hangi noktalara (örneğin D, A, O gibi) bağlı olduğunu söylersen, girişten en kısa rotayı hemen çıkarabilirim.
+- Mevcut haritaya göre yerini öğrenmek için doğrudan Danışma'ya (D) geçebilirsin: G → D (1 adım).
+```
 
 ## Prompt 2 (yapılandırılmış)
 ```
