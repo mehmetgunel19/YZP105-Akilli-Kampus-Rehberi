@@ -11,7 +11,7 @@ Kampüste ziyaretçilere yol gösteren, yön tabelalarını tanıyan ve sorular�
 - Kapalı bağlantı: D – K
 
 ## Kullanılan yapay zekâ aracı
-Claude (ödevin hazırlanmasında). Prompt deneylerinde kullanılan araç: [ARAÇ ADINI YAZ]
+Prompt deneylerinde kullanılan araç: [Gemini]
 
 ## Dosyalar
 | Dosya | İçerik |
