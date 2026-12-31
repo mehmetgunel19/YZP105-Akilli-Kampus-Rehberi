@@ -73,13 +73,22 @@ Soru veya eksik bilgi varsa yalnızca bunu yaz.
 
 ### Gerçek çıktılar
 **Test 1:**
-> [CEVABI OLDUĞU GİBİ YAPIŞTIR]
+> ```
+Rota: G (Giriş) → A (Asansör) → L (Laboratuvar) → K (Kütüphane)
+Adım sayısı: 3
+Uyarı/Not: D-K bağlantısı kapalı olduğu için Kütüphane'ye giden en kısa rota Asansör ve Laboratuvar üzerinden oluşturulmuştur.
+```
 
 **Test 2:**
-> [CEVABI OLDUĞU GİBİ YAPIŞTIR]
-
+> ```
+Nereye gitmek istediğinizi (Giriş, Danışma, Asansör, Kütüphane, Laboratuvar veya Öğrenci İşleri) ve şu an hangi noktada bulunduğunuzu belirtebilir misiniz? Hedefiniz netleştiğinde size en kısa rotayı oluşturabilirim.
+```
 **Test 3:**
-> [CEVABI OLDUĞU GİBİ YAPIŞTIR]
+> ```
+Kantin haritada yer almamaktadır. Haritada bulunmayan bir nokta için rota, yön veya mesafe bilgisi veremiyorum.
+
+Haritadaki mevcut noktalar olan Giriş (G), Danışma (D), Asansör (A), Kütüphane (K), Laboratuvar (L) veya Öğrenci İşleri (O) için yol tarifi isterseniz yardımcı olabilirim.
+```
 
 ## Karşılaştırma
 | Ölçüt | Prompt 1 | Prompt 2 |
